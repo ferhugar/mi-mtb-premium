@@ -1,1 +1,1 @@
-{"name":"Mi KTM","short_name":"Mi KTM","start_url":"./","scope":"./","display":"standalone","background_color":"#141414","theme_color":"#ff791c","icons":[{"src":"mi-ktm-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}],"id":"./"}
+{"name":"Mi KTM","short_name":"Mi KTM","start_url":"./","scope":"./","display":"standalone","background_color":"#141414","theme_color":"#ff791c","icons":[{"src":"ktm-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"ktm-512.png","sizes":"512x512","type":"image/png","purpose":"any"}],"id":"./"}
